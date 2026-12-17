@@ -285,7 +285,7 @@ var ENTRIES = {
       .replace(/[\u0660-\u0669]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-1632)})
       .replace(/[\u06F0-\u06F9]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-1728)});
   }
-  function digits(v){return norm(v).replace(/[\s\-\+\(\)\.]/g,'').replace(/^00/,'')}
+  function digits(v){return norm(v).replace(/[\s\-\+\(\)\.]/g,'')}
   function mark(id,ok){
     var el=document.getElementById(id); if(!el) return;
     el.classList.toggle('bad',!ok);
